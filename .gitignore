@@ -1,0 +1,8 @@
+# Godot 4+ specific ignores
+.godot/
+
+# Not important right now
+*.import
+
+# Krita generated
+*~
